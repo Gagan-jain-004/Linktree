@@ -37,7 +37,7 @@ const links = [
   },
   { 
     id: 4, 
-    label: 'Twitter / X', 
+    label: 'X', 
     subtitle: '@GaganJain004', 
     url: 'https://x.com/GaganJain004', 
     icon: Twitter, 
@@ -104,7 +104,7 @@ export default function Home() {
                 {/* Fallback to initials if image doesn't load or is missing, but display image */}
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="https://media.licdn.com/dms/image/v2/D5603AQFNuY771BqfXQ/profile-displayphoto-crop_800_800/B56Z4JA__PK0AI-/0/1778267719532?e=1782345600&v=beta&t=ctF4PzA4HLuNYUdDLeXjO8_hTf9xNFPnoiSwVRJnw_U"
+                  src="/picc.jpg"
                   alt="Gagan Jain"
                   className="object-cover w-full h-full"
                   onError={(e) => {
